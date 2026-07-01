@@ -2,17 +2,6 @@
 
 A clean and responsive note-taking web application built with **React**, **Vite**, and **Tailwind CSS**. Users can quickly create, view, and delete notes through a modern and intuitive interface. This project demonstrates core React concepts such as Hooks, state management, event handling, and dynamic rendering.
 
----
-
-## 📸 Screenshots
-
-> Add your screenshots inside an `images` folder.
-
-```md
-![Home Page](images/home.png)
-
-![Notes](images/notes.png)
-```
 
 ---
 
